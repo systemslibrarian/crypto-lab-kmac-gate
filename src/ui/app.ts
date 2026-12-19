@@ -545,6 +545,7 @@ export function mount(root: HTMLElement): void {
     state.signed = null
     state.held = null
     render()
+    signBtn.focus()
   })
 
   render()

@@ -565,6 +565,25 @@ test('re-tagging clears the old verdict rather than leaving it to endorse a new 
   await expect(page.locator('#stage-kmac')).toContainText('Nothing verified yet')
 })
 
+test('clearing the tag retires the verdict and moves focus to Compute tag', async ({ page }) => {
+  const compute = page.getByRole('button', { name: 'Compute tag' })
+  const verify = page.getByRole('button', { name: 'Verify tag' })
+  const clear = page.getByRole('button', { name: 'Clear tag' })
+
+  await compute.press('Enter')
+  await verify.press('Enter')
+  await expect(page.locator('#kmac-verdict-panel .verdict-ok')).toHaveCount(1)
+  await clear.press('Enter')
+
+  await expect(compute).toBeFocused()
+  await expect(verify).toBeDisabled()
+  await expect(clear).toBeDisabled()
+  await expect(page.locator('#held-tag')).toHaveCount(0)
+  await expect(page.locator('#kmac-verdict-panel')).toContainText('Nothing verified yet')
+  await page.keyboard.press('Enter')
+  await expect(page.locator('#held-tag')).toHaveCount(1)
+})
+
 test('the held tag survives tampering — it is what makes the rejection possible', async ({ page }) => {
   await page.locator('button:has-text("Compute tag")').click()
   const held = await hexOf(page, '#held-tag')
