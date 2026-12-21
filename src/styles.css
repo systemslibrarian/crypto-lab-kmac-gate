@@ -103,11 +103,13 @@ body {
   padding: 0 clamp(0.9rem, 3vw, 2rem) 3rem;
 }
 
-#app p {
+#app p,
+.reading-wrap p {
   margin: 0 0 0.75rem;
 }
 
-#app h2 {
+#app h2,
+.reading-wrap h2 {
   font-size: clamp(1.15rem, 2.2vw, 1.4rem);
   margin: 0;
   line-height: 1.25;
@@ -118,14 +120,26 @@ body {
   margin: 1.25rem 0 0.5rem;
 }
 
-#app a {
+#app a,
+.reading-wrap a {
   color: var(--accent-ink);
   text-decoration: underline;
   text-underline-offset: 2px;
 }
 
-#app a:hover {
+#app a:hover,
+.reading-wrap a:hover {
   text-decoration-thickness: 2px;
+}
+
+.reading-wrap {
+  max-width: 68rem;
+  margin: 0 auto;
+  padding: 0 clamp(0.9rem, 3vw, 2rem) 1.25rem;
+}
+
+.reading-wrap li + li {
+  margin-top: 0.75rem;
 }
 
 :focus-visible {

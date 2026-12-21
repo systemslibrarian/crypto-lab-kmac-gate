@@ -1,0 +1,59 @@
+{
+  "checkedUtc": "2026-12-21T00:27:24.776474+00:00",
+  "scope": "Bibliographic DOI, edition, byline and catalog-identity checks for defining standards. Official NIST landing-page abstracts consulted for the function descriptions. No new scientific reading credit, full accuracy acceptance or cryptanalysis. Full Further reading/Accuracy rollout tracks remain unchanged.",
+  "catalog": "https://docs.google.com/spreadsheets/d/1vHIyL88IBZHCdwqUG6-ilhVkJpnoqcpyl6CZCqxT-kM/edit",
+  "records": [
+    {
+      "catalogId": "CL11472",
+      "catalogRowAtCheck": 35038,
+      "doi": "10.6028/NIST.FIPS.202",
+      "crossrefDoi": "10.6028/nist.fips.202",
+      "title": "SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions",
+      "crossrefTitle": [
+        "SHA-3 standard :"
+      ],
+      "crossrefSubtitle": [
+        "permutation-based hash and extendable-output functions"
+      ],
+      "authors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "crossrefAuthors": [
+        "National Institute of Standards and Technology (US)"
+      ],
+      "year": 2015,
+      "publisher": "National Institute of Standards and Technology (U.S.)",
+      "crossrefPages": null,
+      "officialSource": "https://csrc.nist.gov/pubs/fips/202/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.FIPS.202",
+      "note": null
+    },
+    {
+      "catalogId": "CL11460",
+      "catalogRowAtCheck": 35026,
+      "doi": "10.6028/NIST.SP.800-185",
+      "crossrefDoi": "10.6028/nist.sp.800-185",
+      "title": "SHA-3 Derived Functions: cSHAKE, KMAC, TupleHash, and ParallelHash",
+      "crossrefTitle": [
+        "SHA-3 derived functions: cSHAKE, KMAC, TupleHash and ParallelHash"
+      ],
+      "crossrefSubtitle": [],
+      "authors": [
+        "John Kelsey",
+        "Shu-jen Chang",
+        "Ray Perlner"
+      ],
+      "crossrefAuthors": [
+        "John Kelsey",
+        "Shu-jen Change",
+        "Ray Perlner"
+      ],
+      "year": 2016,
+      "publisher": "National Institute of Standards and Technology",
+      "crossrefPages": null,
+      "officialSource": "https://csrc.nist.gov/pubs/sp/800/185/final",
+      "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.SP.800-185",
+      "note": "Official NIST author list spells the second author Shu-jen Chang; Crossref spells the surname Change. Display follows the official NIST source; the Crossref variant is retained below."
+    }
+  ]
+}

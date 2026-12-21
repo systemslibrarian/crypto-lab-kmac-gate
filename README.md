@@ -149,6 +149,16 @@ or SHA-512, FIPS 180-4) and the CNSA 2.0 FAQ (October 2026, Ver. 2.2) were read,
 lists KMAC, SHA-3 or SHAKE for general-purpose hashing or key derivation, so that claim was
 removed here, in KNOWN-GAPS.md and in the page's scope panel.
 
+## Further reading
+
+The reading section is visible after the pipeline and scope notes, before the footer.
+DOIs, editions and Master Catalog identities were checked on **21 December 2026 UTC**.
+This is a bibliographic update, not a new scientific reading or full accuracy pass;
+[the verification record](docs/doi-verification.json) preserves that scope.
+
+- **SHA3-256, SHAKE and the shared permutation:** National Institute of Standards and Technology (US). *SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions*. FIPS 202, 2015. [doi:10.6028/NIST.FIPS.202](https://doi.org/10.6028/NIST.FIPS.202). Catalog CL11472.
+- **cSHAKE, KMAC and KMACXOF:** John Kelsey, Shu-jen Chang and Ray Perlner. *SHA-3 Derived Functions: cSHAKE, KMAC, TupleHash, and ParallelHash*. NIST SP 800-185, 2016. [doi:10.6028/NIST.SP.800-185](https://doi.org/10.6028/NIST.SP.800-185). Catalog CL11460. This cites the final 2016 edition. Author spelling follows NIST; Crossref currently spells the second author's surname “Change”.
+
 ## How to Run Locally
 
 ```bash
@@ -156,10 +166,10 @@ npm ci
 npm run dev            # http://localhost:5173/crypto-lab-kmac-gate/
 npm test               # unit tests, including 21 spec KATs
 npm run build          # tsc --noEmit && vite build
-npm run test:browser   # 53 Playwright tests: axe WCAG gate + theme contract + claims suite
+npm run test:browser   # 64 Playwright tests: axe WCAG gate + theme contract + claims suite
 ```
 
-`npm run test:browser` builds first, then serves `dist/` on port 4646, so what is tested is what
+`npm run test:browser` builds first, then serves `dist/` on port 4202, so what is tested is what
 ships.
 
 ## Related Demos
