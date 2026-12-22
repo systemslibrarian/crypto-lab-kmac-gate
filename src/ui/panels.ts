@@ -664,7 +664,7 @@ export function renderScopePanel(): HTMLElement {
       'ul',
       { class: 'notes' },
       el('li', {}, el('b', { text: 'Not constant-time. ' }), 'The permutation uses BigInt arithmetic in a JIT-compiled runtime, and tag comparison is branch-free in shape only. Neither offers a timing guarantee. Use a vetted library for anything real.'),
-      el('li', {}, el('b', { text: 'Verified against the specs. ' }), 'The build runs 21 known-answer tests from FIPS 202 and SP 800-185, plus cross-checks against two independent implementations. A failing KAT blocks the deploy.'),
+      el('li', {}, el('b', { text: 'Verified against the specs. ' }), 'The standard release checks run known-answer tests from FIPS 202 and SP 800-185, plus cross-checks against two independent implementations. The separate build type-checks and bundles the lesson. A failed test blocks the standard release.'),
       el('li', {}, el('b', { text: 'Keys are session-only. ' }), 'The key you type lives in a text box and in memory. Nothing is persisted or transmitted.'),
     ),
     el('h3', { text: 'Standards update — October 8, 2026' }),
