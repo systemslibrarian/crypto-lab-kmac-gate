@@ -1,7 +1,7 @@
 {
-  "checkedUtc": "2026-12-21T00:27:24.776474+00:00",
+  "checkedUtc": "2026-12-22T02:13:42.569623+00:00",
   "scope": "Bibliographic DOI, edition, byline and catalog-identity checks for defining standards. Official NIST landing-page abstracts consulted for the function descriptions. No new scientific reading credit, full accuracy acceptance or cryptanalysis. Full Further reading/Accuracy rollout tracks remain unchanged.",
-  "catalog": "https://docs.google.com/spreadsheets/d/1vHIyL88IBZHCdwqUG6-ilhVkJpnoqcpyl6CZCqxT-kM/edit",
+  "catalog": "Master Catalog; dated work identities and row positions recorded in catalogSelection.",
   "records": [
     {
       "catalogId": "CL11472",
@@ -54,6 +54,104 @@
       "officialSource": "https://csrc.nist.gov/pubs/sp/800/185/final",
       "crossrefSource": "https://api.crossref.org/works/10.6028/NIST.SP.800-185",
       "note": "Official NIST author list spells the second author Shu-jen Chang; Crossref spells the surname Change. Display follows the official NIST source; the Crossref variant is retained below."
+    },
+    {
+      "doi": "10.1007/978-3-540-78967-3_11",
+      "crossrefDoi": "10.1007/978-3-540-78967-3_11",
+      "title": "On the Indifferentiability of the Sponge Construction",
+      "authors": [
+        "Guido Bertoni",
+        "Joan Daemen",
+        "Michaël Peeters",
+        "Gilles Van Assche"
+      ],
+      "editors": [],
+      "year": 2008,
+      "publisher": "Springer Berlin Heidelberg",
+      "citation": "Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. On the Indifferentiability of the Sponge Construction. Advances in Cryptology — EUROCRYPT 2008, LNCS 4965, pp. 181–197, 2008.",
+      "officialSource": "https://link.springer.com/chapter/10.1007/978-3-540-78967-3_11",
+      "crossrefSource": "https://api.crossref.org/works/10.1007/978-3-540-78967-3_11",
+      "catalogId": "CL16396",
+      "catalogRowAtCheck": 41328,
+      "catalogIdentityStatus": "Current Master Catalog DOI and titled work matched to the published specification or construction paper; source-PDF byte equivalence is not inferred.",
+      "checkedUtc": "2026-12-22T02:13:42.569356+00:00"
+    },
+    {
+      "doi": "10.17487/RFC2104",
+      "crossrefDoi": "10.17487/rfc2104",
+      "title": "HMAC: Keyed-Hashing for Message Authentication",
+      "authors": [
+        "H. Krawczyk",
+        "M. Bellare",
+        "R. Canetti"
+      ],
+      "editors": [],
+      "year": 1997,
+      "publisher": "RFC Editor",
+      "citation": "H. Krawczyk, M. Bellare, R. Canetti. HMAC: Keyed-Hashing for Message Authentication. RFC 2104, RFC Editor, 1997.",
+      "officialSource": "https://www.rfc-editor.org/info/rfc2104",
+      "crossrefSource": "https://api.crossref.org/works/10.17487/RFC2104",
+      "catalogId": "CL20103",
+      "catalogRowAtCheck": 44903,
+      "catalogIdentityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
+      "checkedUtc": "2026-12-22T02:13:42.569599+00:00"
     }
-  ]
+  ],
+  "enrichmentScope": "Minimum-four current catalog work selection for construction and secure implementation. Existing template citation rows and policy links retained; added citation copy checked independently and every DOI checked across the full section. Scientific, policy, accuracy and corpus review states unchanged.",
+  "addedReadingRecords": [
+    {
+      "label": "Original sponge construction proof",
+      "citation": "Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. On the Indifferentiability of the Sponge Construction. Advances in Cryptology — EUROCRYPT 2008, LNCS 4965, pp. 181–197, 2008.",
+      "doi": "10.1007/978-3-540-78967-3_11",
+      "catalogId": "CL16396",
+      "checkedUtc": "2026-12-22",
+      "note": "Bertoni, Daemen, Peeters and Van Assche’s original sponge proof supplies the construction foundation beneath the pipeline. FIPS 202 and SP 800-185 separately define the concrete functions, suffixes and encodings executed here."
+    },
+    {
+      "label": "HMAC comparison construction",
+      "citation": "H. Krawczyk, M. Bellare, R. Canetti. HMAC: Keyed-Hashing for Message Authentication. RFC 2104, RFC Editor, 1997.",
+      "doi": "10.17487/RFC2104",
+      "catalogId": "CL20103",
+      "checkedUtc": "2026-12-22",
+      "note": "The keyed-hash construction is the primary comparison reading for the HMAC-versus-KMAC discussion. This page implements KMAC on the Keccak sponge; HMAC is a separate construction with its own hash and key processing."
+    }
+  ],
+  "catalogSelection": {
+    "checkedUtc": "2026-12-22T02:13:42.569626+00:00",
+    "method": "Direct fit to existing constructions and implementation components; original publications and normative standards preferred. Existing citation copy retained. No new scientific review credit.",
+    "records": [
+      {
+        "doi": "10.6028/NIST.FIPS.202",
+        "catalogId": "CL11472",
+        "catalogRowAtCheck": 35038,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
+        "selectionReason": "The normative Keccak, SHA-3 and SHAKE specification for the shared permutation and first pipeline stages."
+      },
+      {
+        "doi": "10.6028/NIST.SP.800-185",
+        "catalogId": "CL11460",
+        "catalogRowAtCheck": 35026,
+        "catalogReviewStatusAtCheck": "Reviewed",
+        "identityStatus": "Current Master Catalog DOI and titled work matched to the published specification or construction paper; source-PDF byte equivalence is not inferred.",
+        "selectionReason": "The final cSHAKE, KMAC and encoding specification for the keyed/customized pipeline stages."
+      },
+      {
+        "doi": "10.1007/978-3-540-78967-3_11",
+        "catalogId": "CL16396",
+        "catalogRowAtCheck": 41328,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Current Master Catalog DOI and titled work matched to the published specification or construction paper; source-PDF byte equivalence is not inferred.",
+        "selectionReason": "Bertoni, Daemen, Peeters and Van Assche’s original sponge proof supplies the construction foundation beneath the pipeline. FIPS 202 and SP 800-185 separately define the concrete functions, suffixes and encodings executed here."
+      },
+      {
+        "doi": "10.17487/RFC2104",
+        "catalogId": "CL20103",
+        "catalogRowAtCheck": 44903,
+        "catalogReviewStatusAtCheck": "Not reviewed",
+        "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
+        "selectionReason": "The keyed-hash construction is the primary comparison reading for the HMAC-versus-KMAC discussion. This page implements KMAC on the Keccak sponge; HMAC is a separate construction with its own hash and key processing."
+      }
+    ]
+  }
 }

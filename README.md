@@ -159,6 +159,11 @@ This is a bibliographic update, not a new scientific reading or full accuracy pa
 - **SHA3-256, SHAKE and the shared permutation:** National Institute of Standards and Technology (US). *SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions*. FIPS 202, 2015. [doi:10.6028/NIST.FIPS.202](https://doi.org/10.6028/NIST.FIPS.202). Catalog CL11472.
 - **cSHAKE, KMAC and KMACXOF:** John Kelsey, Shu-jen Chang and Ray Perlner. *SHA-3 Derived Functions: cSHAKE, KMAC, TupleHash, and ParallelHash*. NIST SP 800-185, 2016. [doi:10.6028/NIST.SP.800-185](https://doi.org/10.6028/NIST.SP.800-185). Catalog CL11460. This cites the final 2016 edition. Author spelling follows NIST; Crossref currently spells the second author's surname “Change”.
 
+- **Original sponge construction proof.** Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. On the Indifferentiability of the Sponge Construction. Advances in Cryptology — EUROCRYPT 2008, LNCS 4965, pp. 181–197, 2008. [doi:10.1007/978-3-540-78967-3_11](https://doi.org/10.1007/978-3-540-78967-3_11). Bertoni, Daemen, Peeters and Van Assche’s original sponge proof supplies the construction foundation beneath the pipeline. FIPS 202 and SP 800-185 separately define the concrete functions, suffixes and encodings executed here.
+- **HMAC comparison construction.** H. Krawczyk, M. Bellare, R. Canetti. HMAC: Keyed-Hashing for Message Authentication. RFC 2104, RFC Editor, 1997. [doi:10.17487/RFC2104](https://doi.org/10.17487/RFC2104). The keyed-hash construction is the primary comparison reading for the HMAC-versus-KMAC discussion. This page implements KMAC on the Keccak sponge; HMAC is a separate construction with its own hash and key processing.
+
+Additional catalog selections checked on **22 December 2026 UTC**. Earlier scientific and policy review dates remain unchanged.
+
 ## How to Run Locally
 
 ```bash
