@@ -647,7 +647,7 @@ function row(label: string, a: string, b: string): HTMLElement {
 export function renderScopePanel(): HTMLElement {
   return el(
     'section',
-    { class: 'panel', 'aria-labelledby': 'scope-h' },
+    { class: 'panel', id: 'scope-panel', 'aria-labelledby': 'scope-h' },
     el(
       'div',
       { class: 'panel-head' },

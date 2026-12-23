@@ -17,6 +17,7 @@ import { staleness, tagDrift, type SignedArtifact, type VerdictRecord } from '..
 import { hexBox, verdict } from './components'
 import { el, field, liveRegion, replace, select } from './dom'
 import { pipelineStages } from '../demo/pipeline'
+import { exhibitStrip, landOnHash, trackExhibitStrip } from './strip'
 import {
   renderContrastPanel,
   renderCorePanel,
@@ -284,6 +285,7 @@ export function mount(root: HTMLElement): void {
   replace(
     root,
     hero,
+    exhibitStrip(),
     renderIntro(),
     el('div', { id: 'core-panel' }, coreOut),
     pipeline,
@@ -421,7 +423,10 @@ export function mount(root: HTMLElement): void {
     // than paint it next to values it does not belong to.
     if (token !== renderToken) return
     replace(contrastOut, renderContrastPanel(capturedReport, naive, facts))
-    document.body.dataset.ready = 'true'
+    if (document.body.dataset.ready !== 'true') {
+      document.body.dataset.ready = 'true'
+      landOnHash()
+    }
   }
 
   function render(): void {
@@ -549,6 +554,7 @@ export function mount(root: HTMLElement): void {
   })
 
   render()
+  trackExhibitStrip()
 }
 
 function section(

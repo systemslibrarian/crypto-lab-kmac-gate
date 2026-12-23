@@ -151,24 +151,44 @@ removed here, in KNOWN-GAPS.md and in the page's scope panel.
 
 ## Further reading
 
-The reading section is visible after the pipeline and scope notes, before the footer.
+The reading section is visible after the pipeline and scope notes, before Related demos.
 DOIs, editions and Master Catalog identities were checked on **21 December 2026 UTC**.
 This is a bibliographic update, not a new scientific reading or full accuracy pass;
 [the verification record](docs/doi-verification.json) preserves that scope.
 
-- **SHA3-256, SHAKE and the shared permutation:** National Institute of Standards and Technology (US). *SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions*. FIPS 202, 2015. [doi:10.6028/NIST.FIPS.202](https://doi.org/10.6028/NIST.FIPS.202). Catalog CL11472.
-- **cSHAKE, KMAC and KMACXOF:** John Kelsey, Shu-jen Chang and Ray Perlner. *SHA-3 Derived Functions: cSHAKE, KMAC, TupleHash, and ParallelHash*. NIST SP 800-185, 2016. [doi:10.6028/NIST.SP.800-185](https://doi.org/10.6028/NIST.SP.800-185). Catalog CL11460. This cites the final 2016 edition. Author spelling follows NIST; Crossref currently spells the second author's surname “Change”.
+<!-- BEGIN GENERATED FURTHER READING -->
 
+The research papers and specifications behind this lab: where each construction comes from, the attacks and analyses that test it, and the standards it follows. Each note says what that source adds to this lab.
+
+- **SHA3-256, SHAKE and the shared permutation.** National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015. [doi:10.6028/NIST.FIPS.202](https://doi.org/10.6028/NIST.FIPS.202). Defines the hash and extendable-output functions used in the first two stages.
+- **cSHAKE, KMAC and KMACXOF.** John Kelsey, Shu-jen Chang and Ray Perlner. SHA-3 Derived Functions: cSHAKE, KMAC, TupleHash, and ParallelHash. NIST SP 800-185, 2016. [doi:10.6028/NIST.SP.800-185](https://doi.org/10.6028/NIST.SP.800-185). Defines the customization and keyed functions used in the last two stages; this link is to the final 2016 edition.
 - **Original sponge construction proof.** Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. On the Indifferentiability of the Sponge Construction. Advances in Cryptology — EUROCRYPT 2008, LNCS 4965, pp. 181–197, 2008. [doi:10.1007/978-3-540-78967-3_11](https://doi.org/10.1007/978-3-540-78967-3_11). Bertoni, Daemen, Peeters and Van Assche’s original sponge proof supplies the construction foundation beneath the pipeline. FIPS 202 and SP 800-185 separately define the concrete functions, suffixes and encodings executed here.
-- **Origin of the Keccak design.** Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. *The Making of KECCAK*. Cryptologia 38(1), pp. 26–60, 2014. [doi:10.1080/01611194.2013.856818](https://doi.org/10.1080/01611194.2013.856818). Catalog CL18539. The designers trace how Keccak grew out of their attempts to fix PANAMA (which led to RadioGatún), how the sponge construction went from a way of stating security claims to the basis of a real design, and the design choices in Keccak, whose permutation every stage of this page runs.
+- **Origin of the Keccak design.** Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. The Making of KECCAK. Cryptologia 38(1), pp. 26–60, 2014. [doi:10.1080/01611194.2013.856818](https://doi.org/10.1080/01611194.2013.856818). The designers trace how Keccak grew out of their attempts to fix PANAMA (which led to RadioGatún), how the sponge construction went from a way of stating security claims to the basis of a real design, and the design choices in Keccak, whose permutation every stage of this page runs.
 - **HMAC comparison construction.** H. Krawczyk, M. Bellare, R. Canetti. HMAC: Keyed-Hashing for Message Authentication. RFC 2104, RFC Editor, 1997. [doi:10.17487/RFC2104](https://doi.org/10.17487/RFC2104). The keyed-hash construction is the primary comparison reading for the HMAC-versus-KMAC discussion. This page implements KMAC on the Keccak sponge; HMAC is a separate construction with its own hash and key processing.
-- **Attacks on secret-prefix MACs.** Bart Preneel, Paul C. van Oorschot. *MDx-MAC and Building Fast MACs from Hash Functions*. Advances in Cryptology — CRYPTO ’95, pp. 1–14, 1995. [doi:10.1007/3-540-44750-4_1](https://doi.org/10.1007/3-540-44750-4_1). Catalog CL14480. Shows that the secret-prefix method, the SHA-256(key ‖ message) construction of the closing contrast panel, is unsatisfactory as a MAC, as are the secret-suffix and envelope methods, and describes a generic forgery attack on iterated MACs.
-- **Key-recovery cryptanalysis of round-reduced KMAC.** Zheng Li, Xiaoyang Dong, Wenquan Bi, Keting Jia, Xiaoyun Wang, Willi Meier. *New Conditional Cube Attack on Keccak Keyed Modes*. IACR Transactions on Symmetric Cryptology 2019(2), pp. 94–124, 2019. [doi:10.46586/tosc.v2019.i2.94-124](https://doi.org/10.46586/tosc.v2019.i2.94-124). Catalog CL2287. Extends the conditional cube attack of Huang et al. to recover keys from round-reduced Keccak keyed modes, including 7-round Keccak-MAC-512 and 9-round KMAC256; the KMAC on this page runs all 24 rounds of Keccak-f[1600].
-- **Power-analysis attack on keyed Keccak hardware.** Pei Luo, Yunsi Fei, Xin Fang, A. Adam Ding, David R. Kaeli, Miriam Leeser. *Side-Channel Analysis of MAC-Keccak Hardware Implementations*. Proceedings of the Fourth Workshop on Hardware and Architectural Support for Security and Privacy (HASP 2015), ACM, pp. 1–8, 2015. [doi:10.1145/2768566.2768567](https://doi.org/10.1145/2768566.2768567). Catalog CL2518. Shows from power traces that an unprotected FPGA implementation of MAC-Keccak, a Keccak MAC under a secret key, is vulnerable to side-channel attacks on its key, with a new attack that targets the output of the first round, and discusses countermeasures; the code on this page is a teaching implementation, not a hardened one.
+- **Attacks on secret-prefix MACs.** Bart Preneel, Paul C. van Oorschot. MDx-MAC and Building Fast MACs from Hash Functions. Advances in Cryptology — CRYPTO ’95, pp. 1–14, 1995. [doi:10.1007/3-540-44750-4_1](https://doi.org/10.1007/3-540-44750-4_1). Shows that the secret-prefix method, the SHA-256(key ‖ message) construction of the closing contrast panel, is unsatisfactory as a MAC, as are the secret-suffix and envelope methods, and describes a generic forgery attack on iterated MACs.
+- **Key-recovery cryptanalysis of round-reduced KMAC.** Zheng Li, Xiaoyang Dong, Wenquan Bi, Keting Jia, Xiaoyun Wang, Willi Meier. New Conditional Cube Attack on Keccak Keyed Modes. IACR Transactions on Symmetric Cryptology 2019(2), pp. 94–124, 2019. [doi:10.46586/tosc.v2019.i2.94-124](https://doi.org/10.46586/tosc.v2019.i2.94-124). Extends the conditional cube attack of Huang et al. to recover keys from round-reduced Keccak keyed modes, including 7-round Keccak-MAC-512 and 9-round KMAC256; the KMAC on this page runs all 24 rounds of Keccak-f[1600].
+- **Power-analysis attack on keyed Keccak hardware.** Pei Luo, Yunsi Fei, Xin Fang, A. Adam Ding, David R. Kaeli, Miriam Leeser. Side-Channel Analysis of MAC-Keccak Hardware Implementations. Proceedings of the Fourth Workshop on Hardware and Architectural Support for Security and Privacy (HASP 2015), ACM, pp. 1–8, 2015. [doi:10.1145/2768566.2768567](https://doi.org/10.1145/2768566.2768567). Shows from power traces that an unprotected FPGA implementation of MAC-Keccak, a Keccak MAC under a secret key, is vulnerable to side-channel attacks on its key, with a new attack that targets the output of the first round, and discusses countermeasures; the code on this page is a teaching implementation, not a hardened one.
+
+<!-- END GENERATED FURTHER READING -->
+
+The list above is generated from `src/reading.json`, which also holds each entry's Master Catalog
+identity. The SP 800-185 entry cites the final 2016 edition. Author spelling follows NIST; Crossref
+currently spells the second author's surname “Change”.
 
 Additional catalog selections checked on **22 December 2026 UTC**. Earlier scientific and policy review dates remain unchanged.
 
 Research and attack papers (the Keccak design history, secret-prefix MAC attacks, round-reduced KMAC cryptanalysis and a power-analysis attack) checked on **23 December 2026 UTC**: each DOI's title, year and first author against OpenAlex and the Master Catalog, and each note against the paper's abstract.
+
+## Related Demos
+
+<!-- BEGIN GENERATED RELATED DEMOS -->
+
+- [MAC Race](https://systemslibrarian.github.io/crypto-lab-mac-race/)
+- [Babel Hash](https://systemslibrarian.github.io/crypto-lab-babel-hash/)
+- [Collision Vault](https://systemslibrarian.github.io/crypto-lab-collision-vault/)
+- [Hash Zoo](https://systemslibrarian.github.io/crypto-lab-hash-zoo/)
+
+<!-- END GENERATED RELATED DEMOS -->
 
 ## How to Run Locally
 
@@ -176,23 +196,13 @@ Research and attack papers (the Keccak design history, secret-prefix MAC attacks
 npm ci
 npm run dev            # http://localhost:5173/crypto-lab-kmac-gate/
 npm test               # unit tests, including 21 spec KATs
-npm run build          # tsc --noEmit && vite build
+npm run build          # reading:check, tsc --noEmit && vite build
+npm run reading:write  # rewrites the reading and related lists here and on the page
 npm run test:browser   # 64 Playwright tests: axe WCAG gate + theme contract + claims suite
 ```
 
 `npm run test:browser` builds first, then serves `dist/` on port 4202, so what is tested is what
 ships.
-
-## Related Demos
-
-- [crypto-lab-mac-race](https://systemslibrarian.github.io/crypto-lab-mac-race/) — the
-  length-extension forgery as a playable attack
-- [crypto-lab-babel-hash](https://systemslibrarian.github.io/crypto-lab-babel-hash/) — hash
-  construction internals and their failure modes
-- [crypto-lab-collision-vault](https://systemslibrarian.github.io/crypto-lab-collision-vault/) —
-  collision resistance
-- [crypto-lab-hash-zoo](https://systemslibrarian.github.io/crypto-lab-hash-zoo/) — the hash
-  function landscape
 
 ## Build & Verify
 

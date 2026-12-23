@@ -1,0 +1,66 @@
+[
+  {
+    "label": "SHA3-256, SHAKE and the shared permutation",
+    "citation": "National Institute of Standards and Technology (US). SHA-3 Standard: Permutation-Based Hash and Extendable-Output Functions. FIPS 202, 2015.",
+    "doi": "10.6028/NIST.FIPS.202",
+    "catalogId": "CL11472",
+    "checkedUtc": "2026-12-22",
+    "note": "Defines the hash and extendable-output functions used in the first two stages."
+  },
+  {
+    "label": "cSHAKE, KMAC and KMACXOF",
+    "citation": "John Kelsey, Shu-jen Chang and Ray Perlner. SHA-3 Derived Functions: cSHAKE, KMAC, TupleHash, and ParallelHash. NIST SP 800-185, 2016.",
+    "doi": "10.6028/NIST.SP.800-185",
+    "catalogId": "CL11460",
+    "checkedUtc": "2026-12-22",
+    "note": "Defines the customization and keyed functions used in the last two stages; this link is to the final 2016 edition."
+  },
+  {
+    "label": "Original sponge construction proof",
+    "citation": "Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. On the Indifferentiability of the Sponge Construction. Advances in Cryptology — EUROCRYPT 2008, LNCS 4965, pp. 181–197, 2008.",
+    "doi": "10.1007/978-3-540-78967-3_11",
+    "catalogId": "CL16396",
+    "checkedUtc": "2026-12-22",
+    "note": "Bertoni, Daemen, Peeters and Van Assche’s original sponge proof supplies the construction foundation beneath the pipeline. FIPS 202 and SP 800-185 separately define the concrete functions, suffixes and encodings executed here."
+  },
+  {
+    "label": "Origin of the Keccak design",
+    "citation": "Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. The Making of KECCAK. Cryptologia 38(1), pp. 26–60, 2014.",
+    "doi": "10.1080/01611194.2013.856818",
+    "catalogId": "CL18539",
+    "checkedUtc": "2026-12-23",
+    "note": "The designers trace how Keccak grew out of their attempts to fix PANAMA (which led to RadioGatún), how the sponge construction went from a way of stating security claims to the basis of a real design, and the design choices in Keccak, whose permutation every stage of this page runs."
+  },
+  {
+    "label": "HMAC comparison construction",
+    "citation": "H. Krawczyk, M. Bellare, R. Canetti. HMAC: Keyed-Hashing for Message Authentication. RFC 2104, RFC Editor, 1997.",
+    "doi": "10.17487/RFC2104",
+    "catalogId": "CL20103",
+    "checkedUtc": "2026-12-22",
+    "note": "The keyed-hash construction is the primary comparison reading for the HMAC-versus-KMAC discussion. This page implements KMAC on the Keccak sponge; HMAC is a separate construction with its own hash and key processing."
+  },
+  {
+    "label": "Attacks on secret-prefix MACs",
+    "citation": "Bart Preneel, Paul C. van Oorschot. MDx-MAC and Building Fast MACs from Hash Functions. Advances in Cryptology — CRYPTO ’95, pp. 1–14, 1995.",
+    "doi": "10.1007/3-540-44750-4_1",
+    "catalogId": "CL14480",
+    "checkedUtc": "2026-12-23",
+    "note": "Shows that the secret-prefix method, the SHA-256(key ‖ message) construction of the closing contrast panel, is unsatisfactory as a MAC, as are the secret-suffix and envelope methods, and describes a generic forgery attack on iterated MACs."
+  },
+  {
+    "label": "Key-recovery cryptanalysis of round-reduced KMAC",
+    "citation": "Zheng Li, Xiaoyang Dong, Wenquan Bi, Keting Jia, Xiaoyun Wang, Willi Meier. New Conditional Cube Attack on Keccak Keyed Modes. IACR Transactions on Symmetric Cryptology 2019(2), pp. 94–124, 2019.",
+    "doi": "10.46586/tosc.v2019.i2.94-124",
+    "catalogId": "CL2287",
+    "checkedUtc": "2026-12-23",
+    "note": "Extends the conditional cube attack of Huang et al. to recover keys from round-reduced Keccak keyed modes, including 7-round Keccak-MAC-512 and 9-round KMAC256; the KMAC on this page runs all 24 rounds of Keccak-f[1600]."
+  },
+  {
+    "label": "Power-analysis attack on keyed Keccak hardware",
+    "citation": "Pei Luo, Yunsi Fei, Xin Fang, A. Adam Ding, David R. Kaeli, Miriam Leeser. Side-Channel Analysis of MAC-Keccak Hardware Implementations. Proceedings of the Fourth Workshop on Hardware and Architectural Support for Security and Privacy (HASP 2015), ACM, pp. 1–8, 2015.",
+    "doi": "10.1145/2768566.2768567",
+    "catalogId": "CL2518",
+    "checkedUtc": "2026-12-23",
+    "note": "Shows from power traces that an unprotected FPGA implementation of MAC-Keccak, a Keccak MAC under a secret key, is vulnerable to side-channel attacks on its key, with a new attack that targets the output of the first round, and discusses countermeasures; the code on this page is a teaching implementation, not a hardened one."
+  }
+]
