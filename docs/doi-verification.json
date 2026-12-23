@@ -95,6 +95,76 @@
       "catalogRowAtCheck": 44903,
       "catalogIdentityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
       "checkedUtc": "2026-12-22T02:13:42.569599+00:00"
+    },
+    {
+      "doi": "10.1080/01611194.2013.856818",
+      "title": "The Making of KECCAK",
+      "authors": [
+        "Guido Bertoni",
+        "Joan Daemen",
+        "Michaël Peeters",
+        "Gilles Van Assche"
+      ],
+      "year": 2014,
+      "venue": "Cryptologia 38(1), pp. 26–60",
+      "citation": "Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. The Making of KECCAK. Cryptologia 38(1), pp. 26–60, 2014.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1080/01611194.2013.856818",
+      "catalogId": "CL18539",
+      "catalogIdentityStatus": "DOI, title and year matched the Master Catalog row; the catalog row carries no author list, so the first author was taken from OpenAlex.",
+      "checkedUtc": "2026-12-23T00:11:55Z"
+    },
+    {
+      "doi": "10.1007/3-540-44750-4_1",
+      "title": "MDx-MAC and Building Fast MACs from Hash Functions",
+      "authors": [
+        "Bart Preneel",
+        "Paul C. van Oorschot"
+      ],
+      "year": 1995,
+      "venue": "Advances in Cryptology — CRYPTO ’95, pp. 1–14",
+      "citation": "Bart Preneel, Paul C. van Oorschot. MDx-MAC and Building Fast MACs from Hash Functions. Advances in Cryptology — CRYPTO ’95, pp. 1–14, 1995.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1007/3-540-44750-4_1",
+      "catalogId": "CL14480",
+      "catalogIdentityStatus": "DOI and title matched the Master Catalog row (venue CRYPTO ’95); the catalog row carries no year or author list, so year and first author were taken from OpenAlex. The abstract was read from a second OpenAlex record of the same paper that has no DOI.",
+      "checkedUtc": "2026-12-23T00:11:55Z"
+    },
+    {
+      "doi": "10.46586/tosc.v2019.i2.94-124",
+      "title": "New Conditional Cube Attack on Keccak Keyed Modes",
+      "authors": [
+        "Zheng Li",
+        "Xiaoyang Dong",
+        "Wenquan Bi",
+        "Keting Jia",
+        "Xiaoyun Wang",
+        "Willi Meier"
+      ],
+      "year": 2019,
+      "venue": "IACR Transactions on Symmetric Cryptology 2019(2), pp. 94–124",
+      "citation": "Zheng Li, Xiaoyang Dong, Wenquan Bi, Keting Jia, Xiaoyun Wang, Willi Meier. New Conditional Cube Attack on Keccak Keyed Modes. IACR Transactions on Symmetric Cryptology 2019(2), pp. 94–124, 2019.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.46586/tosc.v2019.i2.94-124",
+      "catalogId": "CL2287",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row.",
+      "checkedUtc": "2026-12-23T00:11:55Z"
+    },
+    {
+      "doi": "10.1145/2768566.2768567",
+      "title": "Side-Channel Analysis of MAC-Keccak Hardware Implementations",
+      "authors": [
+        "Pei Luo",
+        "Yunsi Fei",
+        "Xin Fang",
+        "A. Adam Ding",
+        "David R. Kaeli",
+        "Miriam Leeser"
+      ],
+      "year": 2015,
+      "venue": "Proceedings of the Fourth Workshop on Hardware and Architectural Support for Security and Privacy (HASP 2015), pp. 1–8",
+      "citation": "Pei Luo, Yunsi Fei, Xin Fang, A. Adam Ding, David R. Kaeli, Miriam Leeser. Side-Channel Analysis of MAC-Keccak Hardware Implementations. Proceedings of the Fourth Workshop on Hardware and Architectural Support for Security and Privacy (HASP 2015), ACM, pp. 1–8, 2015.",
+      "metadataSource": "https://api.openalex.org/works/doi:10.1145/2768566.2768567",
+      "catalogId": "CL2518",
+      "catalogIdentityStatus": "DOI, title, year and first author matched the Master Catalog row.",
+      "checkedUtc": "2026-12-23T00:11:55Z"
     }
   ],
   "enrichmentScope": "Minimum-four current catalog work selection for construction and secure implementation. Existing template citation rows and policy links retained; added citation copy checked independently and every DOI checked across the full section. Scientific, policy, accuracy and corpus review states unchanged.",
@@ -114,6 +184,38 @@
       "catalogId": "CL20103",
       "checkedUtc": "2026-12-22",
       "note": "The keyed-hash construction is the primary comparison reading for the HMAC-versus-KMAC discussion. This page implements KMAC on the Keccak sponge; HMAC is a separate construction with its own hash and key processing."
+    },
+    {
+      "label": "Origin of the Keccak design",
+      "citation": "Guido Bertoni, Joan Daemen, Michaël Peeters, Gilles Van Assche. The Making of KECCAK. Cryptologia 38(1), pp. 26–60, 2014.",
+      "doi": "10.1080/01611194.2013.856818",
+      "catalogId": "CL18539",
+      "checkedUtc": "2026-12-23",
+      "note": "The designers trace how Keccak grew out of their attempts to fix PANAMA (which led to RadioGatún), how the sponge construction went from a way of stating security claims to the basis of a real design, and the design choices in Keccak, whose permutation every stage of this page runs."
+    },
+    {
+      "label": "Attacks on secret-prefix MACs",
+      "citation": "Bart Preneel, Paul C. van Oorschot. MDx-MAC and Building Fast MACs from Hash Functions. Advances in Cryptology — CRYPTO ’95, pp. 1–14, 1995.",
+      "doi": "10.1007/3-540-44750-4_1",
+      "catalogId": "CL14480",
+      "checkedUtc": "2026-12-23",
+      "note": "Shows that the secret-prefix method, the SHA-256(key ‖ message) construction of the closing contrast panel, is unsatisfactory as a MAC, as are the secret-suffix and envelope methods, and describes a generic forgery attack on iterated MACs."
+    },
+    {
+      "label": "Key-recovery cryptanalysis of round-reduced KMAC",
+      "citation": "Zheng Li, Xiaoyang Dong, Wenquan Bi, Keting Jia, Xiaoyun Wang, Willi Meier. New Conditional Cube Attack on Keccak Keyed Modes. IACR Transactions on Symmetric Cryptology 2019(2), pp. 94–124, 2019.",
+      "doi": "10.46586/tosc.v2019.i2.94-124",
+      "catalogId": "CL2287",
+      "checkedUtc": "2026-12-23",
+      "note": "Extends the conditional cube attack of Huang et al. to recover keys from round-reduced Keccak keyed modes, including 7-round Keccak-MAC-512 and 9-round KMAC256; the KMAC on this page runs all 24 rounds of Keccak-f[1600]."
+    },
+    {
+      "label": "Power-analysis attack on keyed Keccak hardware",
+      "citation": "Pei Luo, Yunsi Fei, Xin Fang, A. Adam Ding, David R. Kaeli, Miriam Leeser. Side-Channel Analysis of MAC-Keccak Hardware Implementations. Proceedings of the Fourth Workshop on Hardware and Architectural Support for Security and Privacy (HASP 2015), ACM, pp. 1–8, 2015.",
+      "doi": "10.1145/2768566.2768567",
+      "catalogId": "CL2518",
+      "checkedUtc": "2026-12-23",
+      "note": "Shows from power traces that an unprotected FPGA implementation of MAC-Keccak, a Keccak MAC under a secret key, is vulnerable to side-channel attacks on its key, with a new attack that targets the output of the first round, and discusses countermeasures; the code on this page is a teaching implementation, not a hardened one."
     }
   ],
   "catalogSelection": {
@@ -151,7 +253,32 @@
         "catalogReviewStatusAtCheck": "Not reviewed",
         "identityStatus": "Exact DOI and title matched against the current Master Catalog on 2026-12-22.",
         "selectionReason": "The keyed-hash construction is the primary comparison reading for the HMAC-versus-KMAC discussion. This page implements KMAC on the Keccak sponge; HMAC is a separate construction with its own hash and key processing."
+      },
+      {
+        "doi": "10.1080/01611194.2013.856818",
+        "catalogId": "CL18539",
+        "identityStatus": "DOI, title and year matched the Master Catalog row; the catalog row carries no author list, so the first author was taken from OpenAlex.",
+        "selectionReason": "Origin paper for the Keccak design (unfilled need_origin: SHA-3)."
+      },
+      {
+        "doi": "10.1007/3-540-44750-4_1",
+        "catalogId": "CL14480",
+        "identityStatus": "DOI and title matched the Master Catalog row (venue CRYPTO ’95); the catalog row carries no year or author list, so year and first author were taken from OpenAlex. The abstract was read from a second OpenAlex record of the same paper that has no DOI.",
+        "selectionReason": "Attack analysis behind the SHA-256(key ‖ message) contrast panel."
+      },
+      {
+        "doi": "10.46586/tosc.v2019.i2.94-124",
+        "catalogId": "CL2287",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row.",
+        "selectionReason": "Cryptanalysis of KMAC itself in round-reduced form (need_break: SHA-3)."
+      },
+      {
+        "doi": "10.1145/2768566.2768567",
+        "catalogId": "CL2518",
+        "identityStatus": "DOI, title, year and first author matched the Master Catalog row.",
+        "selectionReason": "Implementation attack on a keyed Keccak MAC; this page states its code is a teaching implementation, not a hardened one, and not constant-time."
       }
     ]
-  }
+  },
+  "researchEnrichmentScope": "Research and attack papers added on 2026-12-23: the Keccak design history, an attack analysis of secret-prefix MACs, round-reduced KMAC cryptanalysis and a power-analysis attack on keyed Keccak hardware. Each DOI was resolved through OpenAlex (metadataSource), its title, year and first author compared with the Master Catalog row, and each note checked against the paper’s abstract. Crossref and publisher pages were not consulted. Earlier records and review states are unchanged."
 }
