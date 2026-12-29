@@ -183,6 +183,7 @@ Research and attack papers (the Keccak design history, secret-prefix MAC attacks
 
 <!-- BEGIN GENERATED RELATED DEMOS -->
 
+- [Inside SHA-3](https://systemslibrarian.github.io/crypto-lab-inside-sha3/)
 - [MAC Race](https://systemslibrarian.github.io/crypto-lab-mac-race/)
 - [Babel Hash](https://systemslibrarian.github.io/crypto-lab-babel-hash/)
 - [Collision Vault](https://systemslibrarian.github.io/crypto-lab-collision-vault/)

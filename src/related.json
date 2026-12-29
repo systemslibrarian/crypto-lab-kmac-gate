@@ -1,5 +1,9 @@
 [
   {
+    "id": "inside-sha3",
+    "title": "Inside SHA-3"
+  },
+  {
     "id": "mac-race",
     "title": "MAC Race"
   },
